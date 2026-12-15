@@ -112,6 +112,8 @@ e7fece87e0ab375b08f2fc9e80aade799efa81b6e9a3f0d31b0d7d4b4ac66b18  02-中级/066-
 223a614ff44ea16c545f28b8dfb2c64476543a917771f944ed7378fb50fa14a9  02-中级/067-配乐寻宝/配乐寻宝｜教学课件.pptx
 8ab682bfa32041bffdaa02cd872c3032e14b3511a1841b0c2d8af713ea2c9d86  02-中级/074-镜中搭档/镜中搭档.sb3
 77ffba66ece823aeebf57dd926b3d39a09d4dde609f3fbfab177fd2415796f2c  02-中级/074-镜中搭档/镜中搭档｜教学课件.pptx
+e9de9aa0bfbbc4380799c6b7cb49090eada2154fead1ecfb463ce06eef8dca92  02-中级/076-图书馆摆书协作/图书馆摆书协作.sb3
+b91d1263dd575ad7d663ef01955eaba8156d22c1055c47185d538867e22a9219  02-中级/076-图书馆摆书协作/图书馆摆书协作｜教学课件.pptx
 cfeae4e0b338ecf129e64179a03ca631cc53fd2ab05e2e2dbfb0037abe8fbfe8  02-中级/084-贪吃蛇坐标练习/贪吃蛇坐标练习.sb3
 d38d9d09b2ca778dcffa43d148676a9276b7b17ca0c29843584b0f32f9170b16  02-中级/084-贪吃蛇坐标练习/贪吃蛇坐标练习｜教学课件.pptx
 e77bc4126b000c16f934115a5b89446db816e82be4cc45e69cc5d0002b1e7354  02-中级/085-排序机器人秀/排序机器人秀.sb3
