@@ -28,6 +28,8 @@ a10ad873fcfd4f7a29a04b7ae0be7c1e7008a31ec5f273e23b12d712335d0eae  01-初级/052-
 498a87c42a52e163ee275d474fe309101be5c8fd8e36d6e4cbc21192c2b794ae  01-初级/052-迷你游乐场售票处/迷你游乐场售票处｜教学课件.pptx
 c4e92699aa39d971397bfc7ff3cc1f590e580f25c39a8d569ff28766ecf9c6e8  01-初级/053-糖果自动贩卖机/糖果自动贩卖机.sb3
 84b23f63e6c338f4217f8b7e9e828a037cda475c81d7d11e7cfc76955df3397c  01-初级/053-糖果自动贩卖机/糖果自动贩卖机｜教学课件.pptx
+600817ac9cc0691fd938e9e8bd17744a5eb357926478636d9c12fc4cb2c1c8f2  01-初级/081-数字便利店/数字便利店.sb3
+357e0985e92366ea724339dfe42ccf10d3a6befe82eff54a59798e17f59c3946  01-初级/081-数字便利店/数字便利店｜教学课件.pptx
 d85f72894af69e6d31c6ffaab00551640afd53829fa37f8e981fde40c0a3cf6e  01-初级/082-密码列车周期表/密码列车周期表.sb3
 4e2bb89ff0d3c8e7dd21c3fb553ddabab4bfc8c8d21f7fe00e0642249c118448  01-初级/082-密码列车周期表/密码列车周期表｜教学课件.pptx
 3ebcafcbb58cd56d32e1dee8f31861c49617d60b0218d99c5fae9e24f97faeef  01-初级/083-比赛记分裁判/比赛记分裁判.sb3
