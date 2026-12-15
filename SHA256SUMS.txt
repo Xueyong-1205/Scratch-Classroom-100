@@ -20,6 +20,8 @@ e7fece87e0ab375b08f2fc9e80aade799efa81b6e9a3f0d31b0d7d4b4ac66b18  02-中级/066-
 77ffba66ece823aeebf57dd926b3d39a09d4dde609f3fbfab177fd2415796f2c  02-中级/074-镜中搭档/镜中搭档｜教学课件.pptx
 cfeae4e0b338ecf129e64179a03ca631cc53fd2ab05e2e2dbfb0037abe8fbfe8  02-中级/084-贪吃蛇坐标练习/贪吃蛇坐标练习.sb3
 d38d9d09b2ca778dcffa43d148676a9276b7b17ca0c29843584b0f32f9170b16  02-中级/084-贪吃蛇坐标练习/贪吃蛇坐标练习｜教学课件.pptx
+01ee30855930f17192868eff7d609691dd1e12b2673b978235bd9b381b0f5f8e  02-中级/096-云朵天气实验室/云朵天气实验室.sb3
+bc05bf5a6d7e4d0f4acaff497db96db1636b9bd472629f24b0959f60deb03d9d  02-中级/096-云朵天气实验室/云朵天气实验室｜教学课件.pptx
 8bfc9f9831c9a3764dbd652b5736fd29cd84cce9a48b91bfb921dfd618a039ba  03-高级/028-云朵小邮局/云朵小邮局.sb3
 88b801d9032539faba3bdd11359160b009541bfba1ece391043cae1a2df13296  03-高级/028-云朵小邮局/云朵小邮局｜教学课件.pptx
 604512aceddbc23a573f649aff00f4c1d1d8da9a19eb50ec9184d1d7257c1154  03-高级/038-程序员送餐/程序员送餐.sb3
