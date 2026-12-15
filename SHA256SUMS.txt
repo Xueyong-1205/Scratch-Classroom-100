@@ -48,6 +48,8 @@ e7fece87e0ab375b08f2fc9e80aade799efa81b6e9a3f0d31b0d7d4b4ac66b18  02-中级/066-
 77ffba66ece823aeebf57dd926b3d39a09d4dde609f3fbfab177fd2415796f2c  02-中级/074-镜中搭档/镜中搭档｜教学课件.pptx
 cfeae4e0b338ecf129e64179a03ca631cc53fd2ab05e2e2dbfb0037abe8fbfe8  02-中级/084-贪吃蛇坐标练习/贪吃蛇坐标练习.sb3
 d38d9d09b2ca778dcffa43d148676a9276b7b17ca0c29843584b0f32f9170b16  02-中级/084-贪吃蛇坐标练习/贪吃蛇坐标练习｜教学课件.pptx
+eb9f5ca333bbc1867520062ba1ebb3024dccd36781a4ab30d4f61935f103289c  02-中级/086-坐标快车路径赛/坐标快车路径赛.sb3
+abe84da2945ca5bc40602ee22c8d004add0b83210e7b87dd8e963f43b31e93f6  02-中级/086-坐标快车路径赛/坐标快车路径赛｜教学课件.pptx
 7dd5dac63593abfc74f22bdaf4c5cd28b29d460ae7b39205ecf8d4b2d27cfe0e  02-中级/087-鸡兔同笼探索馆/鸡兔同笼探索馆.sb3
 d15ef616aa77bced73779e06cc5b8d960be0c6283b4cc2165c66df959178e0e6  02-中级/087-鸡兔同笼探索馆/鸡兔同笼探索馆｜教学课件.pptx
 b1752ec88445c4feb6594318d801e92205211cedfcb0a5268a88111f9c15fadf  02-中级/094-潮汐塔防/潮汐塔防.sb3
